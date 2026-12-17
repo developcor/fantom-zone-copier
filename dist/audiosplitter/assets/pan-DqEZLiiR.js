@@ -1,1 +1,0 @@
-function e(e,t,n){if(!n)return[e,t];let r=Math.max(-1,Math.min(1,n));if(r<0){let n=(r+1)*(Math.PI/2);return[e+t*Math.cos(n),t*Math.sin(n)]}let i=Math.PI/2*r;return[e*Math.cos(i),t+e*Math.sin(i)]}export{e as t};
